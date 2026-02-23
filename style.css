@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  text-align: center;
+  z-index: 2;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 40px rgba(255,0,100,0.5);
+}
+
+.cake {
+  font-size: 60px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-10px);}
+}
+
+.typing {
+  font-size: 2rem;
+  color: #ff4d6d;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid;
+  width: 0;
+  animation: typing 3s steps(30) forwards, blink .7s infinite;
+}
+
+@keyframes typing {
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.name {
+  margin-top: 10px;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.message {
+  margin-top: 15px;
+  color: #ddd;
+  opacity: 0;
+  animation: fade 2s ease forwards;
+  animation-delay: 3s;
+}
+
+@keyframes fade {
+  to { opacity: 1; }
+}
+
+/* hearts */
+.hearts span {
+  position: absolute;
+  color: pink;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-10vh); }
+}
